@@ -1,17 +1,12 @@
 # temporary
 notebooks/Ex6_coevolution.ipynb
-notebooks/Ex7_NEAT.py
 notebooks/Ex8_XCS.ipynb
 notebooks/Ex9_PySR.ipynb
-notebooks/neat_config.txt
 notebooks/robot_maze.py
-notebooks/pygame_assets/car.png
-notebooks/pygame_assets/track.png
 
-notebooks/solutions/Ex5_DE.ipynb
-notebooks/solutions/Ex7_NEAT.py
-notebooks/solutions/Ex8_XCS.ipynb
+notebooks/solutions/Ex7_NEAT.ipynb
 notebooks/solutions/neat_config.txt
+notebooks/solutions/Ex8_XCS.ipynb
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
