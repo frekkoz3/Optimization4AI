@@ -5,6 +5,8 @@ notebooks/robot_maze.py
 
 notebooks/solutions/neat_config.txt
 notebooks/solutions/Ex8_XCS.ipynb
+notebooks/Ex8Bis_XCS.ipynb
+notebooks/solutions/Ex8Bis_XCS.ipynb
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
